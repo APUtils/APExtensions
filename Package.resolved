@@ -1,13 +1,13 @@
 {
-  "originHash" : "d8e6db4d97ae0601cb31ed754886b4c356f759c1cc04c33ce9b8e7b0c5cd7572",
+  "originHash" : "81502af1ff2e6333725ec161f31ab5d87d932619a228d4242fa7e7831420488c",
   "pins" : [
     {
       "identity" : "routablelogger",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/anton-plebanovich/RoutableLogger.git",
+      "location" : "https://github.com/APUtils/RoutableLogger.git",
       "state" : {
-        "revision" : "15961a556f5e8263e5ce777836f4bdf927839ae5",
-        "version" : "1.0.1"
+        "revision" : "e544488de124ab2a72a4e2490759ab6a8a084701",
+        "version" : "2.0.0"
       }
     }
   ],
