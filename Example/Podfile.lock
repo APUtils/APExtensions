@@ -1,20 +1,20 @@
 PODS:
-  - APExtensions (15.0.1):
-    - APExtensions/Core (= 15.0.1)
-    - APExtensions/Dispatch (= 15.0.1)
-    - APExtensions/Occupiable (= 15.0.1)
-    - APExtensions/OptionalType (= 15.0.1)
-    - APExtensions/Storyboard (= 15.0.1)
-    - APExtensions/ViewModel (= 15.0.1)
-  - APExtensions/Core (15.0.1):
+  - APExtensions (16.0.0):
+    - APExtensions/Core (= 16.0.0)
+    - APExtensions/Dispatch (= 16.0.0)
+    - APExtensions/Occupiable (= 16.0.0)
+    - APExtensions/OptionalType (= 16.0.0)
+    - APExtensions/Storyboard (= 16.0.0)
+    - APExtensions/ViewModel (= 16.0.0)
+  - APExtensions/Core (16.0.0):
     - RoutableLogger
-  - APExtensions/Dispatch (15.0.1):
+  - APExtensions/Dispatch (16.0.0):
     - RoutableLogger
-  - APExtensions/Occupiable (15.0.1)
-  - APExtensions/OptionalType (15.0.1)
-  - APExtensions/Storyboard (15.0.1):
+  - APExtensions/Occupiable (16.0.0)
+  - APExtensions/OptionalType (16.0.0)
+  - APExtensions/Storyboard (16.0.0):
     - RoutableLogger
-  - APExtensions/ViewModel (15.0.1)
+  - APExtensions/ViewModel (16.0.0)
   - Nimble (10.0.0)
   - Quick (5.0.1)
   - RoutableLogger (13.0.0)
@@ -35,11 +35,11 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  APExtensions: 1c783b402ac7100f54bc7073cf0e1621d3dcbc8d
+  APExtensions: 0132d3c218627e723e4346f38d3d3b6f377b316f
   Nimble: 5316ef81a170ce87baf72dd961f22f89a602ff84
   Quick: 749aa754fd1e7d984f2000fe051e18a3a9809179
   RoutableLogger: 31ce799b16b4868c169ed68c36e25437dd0ca40e
 
-PODFILE CHECKSUM: af90f4ca1693a45be70240f0b6445fb5ffd13314
+PODFILE CHECKSUM: 3476e410da9edad4515d5043d2c850e0915257b4
 
 COCOAPODS: 1.16.2

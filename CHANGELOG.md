@@ -3,6 +3,58 @@ All notable changes to this project will be documented in this file.
 `APExtensions` adheres to [Semantic Versioning](http://semver.org/).
 
 
+## [16.0.0](https://github.com/APUtils/APExtensions/releases/tag/16.0.0)
+Released on `2026-11-30`
+
+#### Added
+- [BidirectionalCollection] `fifthIndex` and `fifth`
+- [CFString] `asString`
+- [CharacterSet] `printDescription()` and `asArray()` DEBUG methods
+- [Double] `roundTo(precision:)`
+- [Error] `underlyingErrors` and `allUnderlyingErrors`
+- [Error] Static `isConnectionError(_:)` method and a new connection error case
+- [Globals] `windowSafeAreaInsets`
+- [Int] `abs` and `asArray`
+- [Int32] `asInt64`
+- [Int64] `asInt32`
+- [NSMutableAttributedString] `paragraphSpacing` argument for the `set` method
+- [NSString] `asString`
+- [OperatingSystemVersion] `asVersion`
+- [OptionalSuccessClosure] New typealias
+- [RangeReplaceableCollection] `fifth`
+- [Sequence] `dictionaryCompactMapKeysAndMapValues`
+- [String] `skipEmpty` argument for `append` methods
+- [StringProtocol] `asInt64`
+- [UIEdgeInsets] `reversed`
+
+#### Changed
+- Minimum iOS 15, macOS 12, watchOS 9 and tvOS 15, the oldest Xcode 27 supports
+- [AlertController] Popover source fallback is iPad only, so an iPhone action sheet keeps its cancel button on iOS 26
+- [Bundle] `appBuildVersionString` default value
+- [Constants & Globals] `homeButtonHeight` moved to globals, since it is not a constant
+- [Error] Better connection error detection, and `segmentationString` takes `underlyingErrors` into account
+- [Globals] `statusBarHeight` and windows are computed for a scene application
+- [Int64] `asInt` is no longer optional, `asInt32` is optional
+- [Logs] Compress and decompress errors are passed on
+- [NumberFormatter] Uses the POSIX locale
+- [SPM] RoutableLogger from its new home, `APUtils/RoutableLogger`
+- [UIView] `makeCircular` also sets `layer.cornerCurve = .circular`
+
+#### Fixed
+- [Date] Formatters backward mutation
+- [InstantiatableContentView] Content view is centered inside its parent
+- [SPM] The `APExtensionsStoryboard` target builds: it no longer uses `g` from `Core`
+- Window creation for a scene application
+
+#### Removed
+- [Collection] `group(_:)`, please use `swift-algorithms` `grouped(by:)` method instead
+
+#### Renamed
+- [Sequence] `dictionaryMapKeysAndValues` > `dictionaryCompactMapKeysAndValues`
+- [Sequence] `toSet()` > `asSet`
+- [UIView] `makeRound` > `makeCircular`
+
+
 ## [15.0.0](https://github.com/APUtils/APExtensions/releases/tag/15.0.0)
 Released on `2025-04-03`
 

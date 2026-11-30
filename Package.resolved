@@ -4,10 +4,10 @@
     {
       "identity" : "routablelogger",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/APUtils/RoutableLogger.git",
+      "location" : "https://github.com/APUtils/RoutableLogger",
       "state" : {
-        "revision" : "e544488de124ab2a72a4e2490759ab6a8a084701",
-        "version" : "2.0.0"
+        "revision" : "0432416aa21a694f4d91ee1e92dad079639f89a1",
+        "version" : "2.0.1"
       }
     }
   ],
