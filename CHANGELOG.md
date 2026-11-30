@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file.
 `APExtensions` adheres to [Semantic Versioning](http://semver.org/).
 
 
+## [16.0.1](https://github.com/APUtils/APExtensions/releases/tag/16.0.1)
+Released on `2026-11-30`
+
+#### Fixed
+- [UIApplication] [UIScrollView] No unnecessary availability check warnings with the iOS 15 minimum
+
+
 ## [16.0.0](https://github.com/APUtils/APExtensions/releases/tag/16.0.0)
 Released on `2026-11-30`
 
