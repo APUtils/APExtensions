@@ -10,8 +10,13 @@ import UIKit
 import APExtensions
 
 
-@UIApplicationMain
+@main
 class AppDelegate: UIResponder, UIApplicationDelegate {
     static let shared = UIApplication.shared.delegate as! AppDelegate
+}
+
+/// The iOS 27 SDK requires the scene life cycle: an app without one fails to launch.
+/// The window is loaded from `Main.storyboard`, as configured in `Info.plist`.
+class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     var window: UIWindow?
 }

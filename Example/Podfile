@@ -1,5 +1,6 @@
-# Deployment Target
-platform :ios, '12.0'
+# Deployment Target. Every pod target is built for it too (post_install below).
+ios_deployment_target = '15.0'
+platform :ios, ios_deployment_target
 install! 'cocoapods', :warn_for_unused_master_specs_repo => false
 
 # Add pods as frameworks so we could add obj-c and swift 3.0 pods
@@ -29,10 +30,11 @@ post_install do |installer|
     config.build_settings['DEAD_CODE_STRIPPING'] = 'YES'
   end
   
-  # Silence deployment target warnings
+  # Set rather than deleted: a pod's own xcconfig may resolve its deployment target per Xcode version
+  # and come out empty on a newer Xcode, which then builds the pod for the SDK's own iOS version.
   installer.pods_project.targets.each do |target|
     target.build_configurations.each do |config|
-      config.build_settings.delete 'IPHONEOS_DEPLOYMENT_TARGET'
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = ios_deployment_target
       config.build_settings.delete 'ARCHS'
     end
   end

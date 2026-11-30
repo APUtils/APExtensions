@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'APExtensions'
-  s.version          = '15.0.1'
+  s.version          = '16.0.0'
   s.summary          = 'A helpful collection of extensions, controllers and protocols.'
 
   s.description      = <<-DESC
@@ -21,7 +21,7 @@ A helpful collection of extensions, controllers and protocols. See documentation
   s.author           = { 'Anton Plebanovich' => 'anton.plebanovich@gmail.com' }
   s.source           = { :git => 'https://github.com/APUtils/APExtensions.git', :tag => s.version.to_s }
 
-  s.ios.deployment_target = '11.0'
+  s.ios.deployment_target = '15.0'
   s.swift_versions = ['5']
   
   # 1.12.0: Ensure developers won't hit CocoaPods/CocoaPods#11402 with the resource
@@ -61,20 +61,20 @@ A helpful collection of extensions, controllers and protocols. See documentation
   end
   
   s.subspec 'Occupiable' do |subspec|
-      subspec.ios.deployment_target = '11.0'
-      subspec.osx.deployment_target = '10.13'
-      subspec.watchos.deployment_target = '4.0'
-      subspec.tvos.deployment_target = '11.0'
+      subspec.ios.deployment_target = '15.0'
+      subspec.osx.deployment_target = '12.0'
+      subspec.watchos.deployment_target = '9.0'
+      subspec.tvos.deployment_target = '15.0'
       
       subspec.source_files = 'APExtensions/Classes/Core/_Protocols/Occupiable/Occupiable.swift'
       subspec.resource_bundle = {"APExtensions.Occupiable.privacy"=>"APExtensions/Privacy/APExtensions.Occupiable/PrivacyInfo.xcprivacy"}
   end
   
   s.subspec 'OptionalType' do |subspec|
-      subspec.ios.deployment_target = '11.0'
-      subspec.osx.deployment_target = '10.13'
-      subspec.watchos.deployment_target = '4.0'
-      subspec.tvos.deployment_target = '11.0'
+      subspec.ios.deployment_target = '15.0'
+      subspec.osx.deployment_target = '12.0'
+      subspec.watchos.deployment_target = '9.0'
+      subspec.tvos.deployment_target = '15.0'
       
       subspec.source_files = 'APExtensions/Classes/Core/_Protocols/OptionalType/OptionalType.swift'
       subspec.resource_bundle = {"APExtensions.OptionalType.privacy"=>"APExtensions/Privacy/APExtensions.OptionalType/PrivacyInfo.xcprivacy"}

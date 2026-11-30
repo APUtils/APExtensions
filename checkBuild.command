@@ -12,12 +12,12 @@ echo -e "\nBuilding Pods project..."
 set -o pipefail && xcodebuild -workspace "Example/APExtensions.xcworkspace" -scheme "APExtensions-Example" -configuration "Release" -sdk iphonesimulator | xcpretty
 
 echo -e "\nPerforming tests..."
-simulator_id="$(xcrun simctl list devices available iPhone | grep " SE " | tail -1 | sed -e "s/.*(\([0-9A-Z-]*\)).*/\1/")"
+simulator_id="$(xcrun simctl list devices available iPhone | { grep " SE " || true; } | tail -1 | sed -e "s/.*(\([0-9A-Z-]*\)).*/\1/")"
 if [ -n "${simulator_id}" ]; then
     echo "Using iPhone SE simulator with ID: '${simulator_id}'"
 
 else
-    simulator_id="$(xcrun simctl list devices available iPhone | grep "^    " | tail -1 | sed -e "s/.*(\([0-9A-Z-]*\)).*/\1/")"
+    simulator_id="$(xcrun simctl list devices available iPhone | { grep "^    " || true; } | tail -1 | sed -e "s/.*(\([0-9A-Z-]*\)).*/\1/")"
     if [ -n "${simulator_id}" ]; then
         echo "Using iPhone simulator with ID: '${simulator_id}'"
         
