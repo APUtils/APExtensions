@@ -66,21 +66,11 @@ public extension UIApplication {
     
     /// Returns the first key window across all connected scenes
     var firstKeyWindow: UIWindow? {
-        if #available(iOS 15.0, *) {
-            return connectedScenes
-                .compactMap {
-                    ($0 as? UIWindowScene)?.keyWindow
-                }
-                .first
-            
-        } else if #available(iOS 13.0, *) {
-            return connectedScenes
-                .flatMap { ($0 as? UIWindowScene)?.windows ?? [] }
-                .first { $0.isKeyWindow }
-            
-        } else {
-            return keyWindow
-        }
+        connectedScenes
+            .compactMap {
+                ($0 as? UIWindowScene)?.keyWindow
+            }
+            .first
     }
 }
 

@@ -70,23 +70,13 @@ public extension UIScrollView {
     
     /// Set value for top `contentInset` and `scrollIndicatorInsets`
     func setTopInset(_ topInset: CGFloat) {
-        if #available(iOS 11.0, *) {
-            contentInsetAdjustmentBehavior = .never
-        }
-        if #available(iOS 13.0, *) {
-            automaticallyAdjustsScrollIndicatorInsets = false
-        }
+        contentInsetAdjustmentBehavior = .never
+        automaticallyAdjustsScrollIndicatorInsets = false
         
         contentInset.top = topInset
         
-        if #available(iOS 14.0, *) {
-            verticalScrollIndicatorInsets.top = topInset
-            horizontalScrollIndicatorInsets.top = topInset
-        } else if #available(iOS 13.0, *) {
-            // Scroll indicator inset behavior changed on iOS 13 and now its added to `contentInset`
-        } else {
-            scrollIndicatorInsets.top = topInset
-        }
+        verticalScrollIndicatorInsets.top = topInset
+        horizontalScrollIndicatorInsets.top = topInset
     }
     
     /// Set 64 for top `contentInset` and `scrollIndicatorInsets`
@@ -96,23 +86,13 @@ public extension UIScrollView {
     
     /// Set value for bottom `contentInset` and `scrollIndicatorInsets`
     func setBottomInset(_ bottomInset: CGFloat) {
-        if #available(iOS 11.0, *) {
-            contentInsetAdjustmentBehavior = .never
-        }
-        if #available(iOS 13.0, *) {
-            automaticallyAdjustsScrollIndicatorInsets = false
-        }
+        contentInsetAdjustmentBehavior = .never
+        automaticallyAdjustsScrollIndicatorInsets = false
         
         contentInset.bottom = bottomInset
         
-        if #available(iOS 14.0, *) {
-            verticalScrollIndicatorInsets.bottom = bottomInset
-            horizontalScrollIndicatorInsets.bottom = bottomInset
-        } else if #available(iOS 13.0, *) {
-            // Scroll indicator inset behavior changed on iOS 13 and now its added to `contentInset`
-        } else {
-            scrollIndicatorInsets.bottom = bottomInset
-        }
+        verticalScrollIndicatorInsets.bottom = bottomInset
+        horizontalScrollIndicatorInsets.bottom = bottomInset
     }
     
     /// Set 49 for bottom `contentInset` and `scrollIndicatorInsets`
